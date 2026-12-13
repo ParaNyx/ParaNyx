@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats"><img src="https://github-readme-stats.vercel.app/api?username=ParaNyx&show_icons=true&theme=dark&hide_border=true&include_private=true&count_private=true" width="480" alt="ParaNyx's GitHub Stats"></a>
+  <a href="https://github.com/anuraghazra/github-readme-stats"><img src="https://github-readme-stats.vercel.app/api?username=ParaNyx&show_icons=true&theme=dark&hide_border=true&include_private=true&count_private=true&cache_seconds=18000" width="480" alt="ParaNyx's GitHub Stats"></a>
 </p>
 
 ## Featured tool
@@ -36,7 +36,7 @@ A local-first clip library: recordings land in an inbox, ClipVault auto-sorts th
 [![Windows](https://img.shields.io/badge/Windows-10%2F11-555555?style=flat-square&logo=windows11&logoColor=white)](https://github.com/ParaNyx/ClipVault#requirements)
 [![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-success?style=flat-square)](https://github.com/ParaNyx/ClipVault/blob/main/LICENSE)
-[![Latest release](https://img.shields.io/github/v/release/ParaNyx/ClipVault?style=flat-square)](https://github.com/ParaNyx/ClipVault/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/ParaNyx/ClipVault/total?style=flat-square)](https://github.com/ParaNyx/ClipVault/releases)
+[![Latest release](https://img.shields.io/github/v/release/ParaNyx/ClipVault?style=flat-square&cacheSeconds=300)](https://github.com/ParaNyx/ClipVault/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/ParaNyx/ClipVault/total?style=flat-square&cacheSeconds=300)](https://github.com/ParaNyx/ClipVault/releases)
 
 **[Download the latest release](https://github.com/ParaNyx/ClipVault/releases/latest)** · **[See the screenshots](https://github.com/ParaNyx/ClipVault#screenshots)**
