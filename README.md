@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats"><img src="https://github-readme-stats.vercel.app/api?username=ParaNyx&show_icons=true&theme=dark&hide_border=true&include_private=true&count_private=true&cache_seconds=18000" width="480" alt="ParaNyx's GitHub Stats"></a>
+  <a href="https://github.com/stats-organization/github-stats-extended"><img src="https://github-stats-extended.vercel.app/api?username=ParaNyx&show_icons=true&theme=dark&hide_border=true&include_private=true&count_private=true&cache_seconds=18000" width="480" alt="ParaNyx's GitHub Stats"></a>
 </p>
 
 ## Featured tool
